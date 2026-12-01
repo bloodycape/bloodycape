@@ -1,10 +1,10 @@
 
-　<p align="center">Hi
+　<p align="center">₊˚ ✧ ━━━━⊱⋆⊰━━━━ ✧ ₊˚
 
   ⠀⠀⠀
 　
 
- <p align="center"><img width="400" height="400"src="https://i.ibb.co/JRh8CRwb/IMG-1495.jpg)" />
+ <p align="center"><img width="550" height="200"src="https://i.ibb.co/SXFV5my5/actor.jpg)" />
 
    
   　<p align="center">[rentry](https://rentry.co/vinyI) 𖤣.𖥧.𖡼.⚘ [ata](https://tilltheend.atabook.org/) 𖥧.⚘.𖤣.𖡼 [twt](bahhhhba) 
